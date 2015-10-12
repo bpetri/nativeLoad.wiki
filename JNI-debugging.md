@@ -1,6 +1,5 @@
 # How to debug your native code in Android
 ***
-## Before beginning
 - Debugging currently only works on rooted devices. Make sure your phone or emulator is rooted and is root when you enter adb. Check this by adb'ing into your device and it should look something like `root@<phone_name>:/ #`
 - Debugging doesn't work on API 16
 
