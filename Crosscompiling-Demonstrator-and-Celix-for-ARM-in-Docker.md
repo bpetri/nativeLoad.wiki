@@ -25,16 +25,18 @@
   
 Output:  
   
-`foo.so: ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /system/bin/linker, not stripped`  
-OR  
-`foo.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, not stripped`
+> foo.so: ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /system/bin/linker, not stripped
+
+  OR   
+
+> foo.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, not stripped
   
 ### ARM v7
 `readelf -a -W <File> | grep Tag`
   
 Output example  
   
-`  Tag        Type                         Name/Value  
+> Tag        Type                         Name/Value  
   Tag_CPU_name: "ARM v7"  
   Tag_CPU_arch: v7  
   Tag_CPU_arch_profile: Application  
@@ -49,4 +51,4 @@ Output example
   Tag_ABI_enum_size: int  
   Tag_ABI_HardFP_use: SP and DP  
   Tag_ABI_optimization_goals: Aggressive Speed  
-  Tag_CPU_unaligned_access: v6`  
+  Tag_CPU_unaligned_access: v6  
