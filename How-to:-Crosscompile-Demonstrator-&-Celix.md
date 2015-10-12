@@ -20,18 +20,14 @@
 [Build ](https://github.com/bpetri/nativeLoad/blob/master/Dockerfiles/Dockerfile.build)  
 
 ## Checking ARM version of a File
-### ARM v5 & ARM v8a (Aarch64)
+### ARM v8a (Aarch64)
 `file foo.so`
   
 Output:  
-  
-> foo.so: ELF 32-bit LSB shared object, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /system/bin/linker, not stripped
-
-  OR   
-
+ 
 > foo.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, not stripped
   
-### ARM v7
+### ARM v5 & ARM v7 
 `readelf -a -W <File> | grep Tag`
   
 Output example  
