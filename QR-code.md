@@ -12,7 +12,7 @@ Why QR?
 - More phones can use it
 - Larger distance  
   
-Eventually we decided to go with the QR-code. It eventually came down to the fact that not every phone has a NFC reader and almost all phones have a camera. 
+Eventually we decided to go with the QR-code. It eventually came down to the fact that not every phone has a NFC reader and almost all phones have a camera. We also weren't that interested in the security aspect of NFC.
 
 ### Implementation
 We made a program that can run on all systems to create QR-codes. We can store enough data on them to configure the celix framework. When an QR-code is generated it is shown on the screen but a image is also saved on the computer so you can print it.
