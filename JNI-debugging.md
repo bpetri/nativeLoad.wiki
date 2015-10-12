@@ -7,5 +7,6 @@
 1. Add `android:debuggable="true"` to the `<application>` tag in AndroidManifest.xml
 2. Add `APP_OPTIM := debug` to Application.mk
 3. Open a terminal and `cd $PROJECT_DIR/src/main`
-4. `ndk-gdb`
-5. Make sure you have `ndk-gdb` in your `PATH`. `ndk-gdb` is located in `$SDK_DIR/ndk-bundle`
+4. Make sure you have `ndk-gdb` in your `PATH`. `ndk-gdb` is located in `$SDK_DIR/ndk-bundle`
+5. `ndk-gdb`
+6. If you want to debug a bundle, add the `<bundle_name>.so` to `$PROJECT_DIR/src/main/obj/local/$CPU_ABI`
