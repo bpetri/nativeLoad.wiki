@@ -1,2 +1,0 @@
-# Config.java
-The Config class is used for generating, reading and writing the config.properties used by apache celix. There's also a function to retrieve the ip-addres of the phone. There is only one instance of this object. This object is made inside the Model class which is implementing the singleton pattern.
