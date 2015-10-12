@@ -28,7 +28,7 @@ Output:
 > foo.so: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, not stripped
   
 ### ARM v5 & ARM v7 
-`readelf -a -W <File> | grep Tag`
+`readelf -a -W foo.so | grep Tag`
   
 Output example  
   
