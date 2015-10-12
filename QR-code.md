@@ -5,7 +5,8 @@ We needed a way to easily configure the celix framework and we researched some p
 Why NFC?  
 - More secure transaction
 - More options
-- Tag is reusable
+- Tag is reusable  
+
 Why QR?
 - Cheaper
 - More phones can use it
