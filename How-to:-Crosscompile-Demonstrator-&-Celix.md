@@ -1,26 +1,28 @@
 ## Crosscompile demonstrator & Celix for ARM with Docker
 
 1. Install [Docker](http://docs.docker.com/mac/started/)
-2. Copy the docker files you need from below this article
+2. Download the Dockerfiles you need from below
 3. Make a directory on your file system where celix & demonstrator will be located
-4. Clone demonstrator git clone https://github.com/INAETICS/demonstrator.git
-5. Checkout to the android branch git checkout android
-6. Clone Apache Celix  git clone https://github.com/apache/celix.git
+4. Clone demonstrator `git clone https://github.com/INAETICS/demonstrator.git`
+5. Checkout to the android branch `cd demonstrator && git checkout android && cd ..`
+6. Clone Apache Celix  `git clone https://github.com/apache/celix.git`
+7. Checkout to the develop branch `cd celix && git checkout develop && cd ..`
 7. Place the setup docker file anywhere you want on the file system (Don't put it in the folder containing celix & demonstrator)
-8. Build the setup -> docker build -t setup - < Dockerfile (Make sure you are in the folder where the dockerfile is and name it Dockerfile!)
+8. Build the setup -> `docker build -t setup_<cpu_abi> .` - < Dockerfile (Make sure you are in the folder where the dockerfile is and name it Dockerfile!)
 9. Place the Build Dockerfile in the directory containing Celix and Demonstrator
-10. Build it -> docker build -t builder . (Have to be inside the directory)
-11. Run it -> docker run --name build builder
-12. Copy the files from the builder to local file system -> docker cp build:/demonstrator/demonstrator <PathWhereToSave> && docker cp build:/build/output/celix <PathWhereToSave> 
+10. Edit the line that says `FROM` (line 16) to `FROM <cpu_abi>` where `<cpu_abi>` can be armeabi, armeabi-v7a or aarch64
+11. Build it -> `docker build -t <image_name> .` (Have to be inside the directory)
+12. Run it -> `docker run --name <container_name> <image_name>`
+13. Copy the files from the builder to local file system -> `docker cp <container_name>:/demonstrator/deploy <path> && docker cp <container_name>:/build/output/celix <path>`
 
 ## Dockerfiles:
-[ARM v5 ](https://github.com/bpetri/nativeLoad/blob/master/Dockerfiles/Dockerfile.arm)  
-[ARM v7 ](https://github.com/bpetri/nativeLoad/blob/master/Dockerfiles/Dockerfile.armv7a)  
-[ARM v8a ](https://github.com/bpetri/nativeLoad/blob/master/Dockerfiles/Dockerfile.armv8a)  
+[Setup armeabi ](https://github.com/bpetri/nativeLoad/blob/master/Dockerfiles/Dockerfile.arm)  
+[Setup armeabi-v7a ](https://github.com/bpetri/nativeLoad/blob/master/Dockerfiles/Dockerfile.armv7a)  
+[Setup aarch64 ](https://github.com/bpetri/nativeLoad/blob/master/Dockerfiles/Dockerfile.armv8a)  
 [Build ](https://github.com/bpetri/nativeLoad/blob/master/Dockerfiles/Dockerfile.build)  
 
 ## Checking ARM version of a File
-### ARM v8a (Aarch64)
+### ARM v8a (aarch64)
 `file foo.so`
   
 Output:  
