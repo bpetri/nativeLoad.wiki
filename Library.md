@@ -25,7 +25,11 @@ Also specifies the parameters how to build the jni part and which prebuilt share
 APP_ABI tells the application for which ABI's to build it.  
 [Official Android documentation](https://developer.android.com/ndk/guides/application_mk.html)
 ## jni_part.c
-This is C code which has callbacks to java code (Celix.java) 
+
+This is C code which has functions that do something with the Celix framework and callbacks to java code (Celix.java)  
+
+The functions that look like this `JNIEXPORT jint JNICALL <java_android_package_name>_<classname>_<methodname>(JNIEnv* je, jobject obj)` are functions that can be called from the Java class, in this case `Celix.java`. In this class there are methods that look like this: `public native int <methodname>()`. These are the methods that correspond with the methods in jni_part.c. So if you call the method `<methodname>()` you actually call `JNIEXPORT jint JNICALL <java_android_package_name>_<classname>_<methodname>(JNIEnv* je, jobject obj)`
+
 There is also a logger started in the onload which redirects stdio to logcat and callback in Celix.java. 
 This code is mainly used to communicate with [Apache celix](https://celix.apache.org/) to start/stop and install/delete/run/stop bundles.  
 The confirm*(*) methods in this file will attach to the java environment and execute the callback methods.
