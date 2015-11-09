@@ -28,6 +28,6 @@ APP_ABI tells the application for which ABI's to build it.
 This is C code which has callbacks to java code (Celix.java) 
 There is also a logger started in the onload which redirects stdio to logcat and callback in Celix.java. 
 This code is mainly used to communicate with [Apache celix](https://celix.apache.org/) to start/stop and install/delete/run/stop bundles.  
-The confirm...(...) methods in this file will attach to the java environment and execute the callback methods.
+The confirm*(*) methods in this file will attach to the java environment and execute the callback methods.
 This is also the part where native communication with the framework is being done.
 There is a bundle listener attached when starting with a callback method to Celix.java. This takes care of syncing the framework with the Celix.java
