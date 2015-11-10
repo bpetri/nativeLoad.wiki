@@ -16,10 +16,10 @@
 13. Copy the files from the builder to local file system -> `docker cp <container_name>:/demonstrator/deploy <path> && docker cp <container_name>:/build/output/celix <path>`
 
 ## Dockerfiles:
-[Setup armeabi ](https://github.com/bpetri/nativeLoad/blob/master/Dockerfiles/Dockerfile.arm)  
-[Setup armeabi-v7a ](https://github.com/bpetri/nativeLoad/blob/master/Dockerfiles/Dockerfile.armv7a)  
-[Setup aarch64 ](https://github.com/bpetri/nativeLoad/blob/master/Dockerfiles/Dockerfile.armv8a)  
-[Build ](https://github.com/bpetri/nativeLoad/blob/master/Dockerfiles/Dockerfile.build)  
+[Setup armeabi ](https://github.com/bpetri/nativeLoad/blob/master/extras/Dockerfiles/Dockerfile.arm)  
+[Setup armeabi-v7a ](https://github.com/bpetri/nativeLoad/blob/master/extras/Dockerfiles/Dockerfile.armv7a)  
+[Setup aarch64 ](https://github.com/bpetri/nativeLoad/blob/master/extras/Dockerfiles/Dockerfile.armv8a)  
+[Build ](https://github.com/bpetri/nativeLoad/blob/master/extras/Dockerfiles/Dockerfile.build)  
 
 ## Checking ARM version of a File
 ### ARM v8a (aarch64)
