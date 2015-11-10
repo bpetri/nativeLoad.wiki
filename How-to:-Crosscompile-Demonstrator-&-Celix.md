@@ -10,7 +10,7 @@
 7. Place the setup docker file anywhere you want on the file system (Don't put it in the folder containing celix & demonstrator)
 8. Build the setup -> `docker build -t setup_<cpu_abi> .` - < Dockerfile (Make sure you are in the folder where the dockerfile is and name it Dockerfile!)
 9. Place the Build Dockerfile in the directory containing Celix and Demonstrator
-10. Edit the line that says `FROM` (line 16) to `FROM <cpu_abi>` where `<cpu_abi>` can be armeabi, armeabi-v7a or aarch64
+10. Edit the line that says `FROM` (line 16) to `FROM setup_<cpu_abi>` where `<cpu_abi>` can be armeabi, armeabi-v7a or aarch64
 11. Build it -> `docker build -t <image_name> .` (Have to be inside the directory)
 12. Run it -> `docker run --name <container_name> <image_name>`
 13. Copy the files from the builder to local file system -> `docker cp <container_name>:/demonstrator/deploy <path> && docker cp <container_name>:/build/output/celix <path>`
