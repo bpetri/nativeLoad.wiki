@@ -1,4 +1,4 @@
-Libffi does compile for ARM but doesn't work out of the box for Android.
+Libffi does compile for ARM but doesn't work out of the box for Android. The closures will not work for Android out of the box.
 To solve this problem I've found the following solution:
 
 run the autogen.sh  
