@@ -1,4 +1,10 @@
+## Crosscompile using our scripts
+We made simple shell scripts to do the cross-compiling for us. These scripts have been tested and confirmed working on Ubuntu 15 and Fedora systems.
+[Page of source/compile scripts we used](https://github.com/marcojansen/android-inaetics)
+
 ## Crosscompile demonstrator & Celix for ARM with Docker
+
+Instead of the shell scripts it is also possible to cross-compile using Docker. This takes more time and is not recommended when you're editing the code often. 
 
 1. Install [Docker](http://docs.docker.com/mac/started/)
 2. Download the Dockerfiles you need from below
