@@ -13,7 +13,7 @@ For NFC we had to buy NFC-tags and not every phone has a NFC scanner. You need m
 Qr-codes didn't have these disadvantages, almost every phone has a camera these days and the codes can be scanned by multiple people at the same time. There was also no cost related to QR-codes and it is very easy to use.
 
 This is why we chose for QR-codes.  
-The QR-code generator we made and used can be found [Here](https://github.com/marcojansen/QRGenerator).
+The QR-code generator we made and used can be found [here](https://github.com/marcojansen/QRGenerator).
 
 ---
 
