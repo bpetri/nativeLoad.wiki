@@ -1,1 +1,2 @@
+The celix_bundles folder can be found [here.](https://github.com/bpetri/nativeLoad/tree/master/app/src/main/assets/celix_bundles)
 Contains all the bundles compiled for different architectures. The Model class decides which bundles the architecture of the phone needs. The asset folder can be easily accessed through the AssetManager. During startup of the application these bundles are copied to the storage of the phone.
