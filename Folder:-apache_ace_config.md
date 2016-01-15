@@ -1,5 +1,6 @@
 #Apache Ace configuration
 This page shows you how to configure Apache Ace remotely.
+The files can be found [here.](https://github.com/bpetri/nativeLoad/tree/master/extras/apache_ace_config)
 
 ##ace_init.py
 ###Synopsis
