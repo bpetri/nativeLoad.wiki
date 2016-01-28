@@ -10,3 +10,6 @@ In this explanation you can find the following
 ## Kubernetes-demo-cluster
 The Kubernetes-demo-cluster has been adapted so phones can be included as well.
 Check [this](https://github.com/fieldhof/kubernetes-demo-phones) repo on how to do this (RTFM)
+
+## Automation bundle for Apache ACE
+We made a Automation bundle for Apache ACE, check it [here](https://github.com/fieldhof/ace_automation)
