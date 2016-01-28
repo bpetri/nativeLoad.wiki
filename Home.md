@@ -6,3 +6,7 @@ In this explanation you can find the following
 * Classes and their purpose (Class)
 * Choices and why these choices have been made (Choices made)
 * Easy tutorials how to do certain things (How-to)
+
+## Kubernetes-demo-cluster
+The Kubernetes-demo-cluster has been adapted so phones can be included as well.
+Check [this](https://github.com/fieldhof/kubernetes-demo-phones) repo on how to do this (RTFM)
